@@ -1,25 +1,254 @@
-# OFFMODE — React fashion store
+# OFFMODE — Objects of Desire
 
-## Start on Mac / Windows
-Install Node.js 22.13+ (22 LTS recommended). Open this folder in VS Code.
+### Full-Stack Fashion E-Commerce & Retail POS System
 
-```sh
+A modern, premium fashion e-commerce platform built with React.js,
+Node.js and SQLite. OFFMODE combines a luxury shopping experience
+with inventory management, advanced billing and retail POS functionality.
+
+## 🌐 Live Demo
+
+- Website: https://offmode.onrender.com
+- Admin Dashboard: https://offmode.onrender.com/admin.html
+- POS System: https://offmode.onrender.com/pos.html
+
+## 🛠️ Technology Stack
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+| Technology | Purpose |
+|---|---|
+| React.js | Frontend Development |
+| JavaScript | Application Logic |
+| CSS3 | Responsive UI Design |
+| Node.js | Backend Development |
+| SQLite | Database Management |
+| Axios | API Communication |
+| Vite | Development & Production Build |
+| Render | Cloud Deployment |
+| Git & GitHub | Version Control |
+
+## ✨ Key Features
+
+### 🛍️ E-Commerce Store
+
+- Premium fashion-inspired user interface
+- 150-product catalogue
+- Men, Women and Accessories collections
+- Product search and category filtering
+- Product size selection
+- Responsive desktop and mobile design
+- Interactive shopping experience
+
+### 🛒 Advanced Shopping Cart
+
+- Product images and details
+- Quantity management
+- Product removal
+- Coupon discounts
+- Order summary
+- Delivery progress indicator
+- Checkout functionality
+
+### 💳 Payment System
+
+- Credit Card
+- Debit Card
+- UPI
+- Net Banking
+- Digital Wallet
+- EMI
+- Cash on Delivery
+
+All payment methods are implemented for demonstration purposes.
+No real financial transactions are processed.
+
+### 🧾 Invoice & Billing System
+
+- Product images inside invoices
+- Product quantity and pricing
+- Discount calculation
+- Order information
+- Payment method details
+- Invoice barcode
+- Printable invoice
+- Save invoice as PDF using browser printing
+
+### 🏪 Retail POS System
+
+- Product search
+- Barcode-based product selection
+- Retail billing interface
+- Cash payment calculation
+- Cash received and return amount
+- Invoice generation
+
+### 📊 Admin Dashboard
+
+- Product management
+- Inventory monitoring
+- Customer management
+- Order management
+- Revenue overview
+- Low-stock monitoring
+
+## 📸 Project Screenshots
+
+### Homepage
+
+![Homepage](screenshots/homepage.png)
+
+### Product Collection
+
+![Products](screenshots/products.png)
+
+### Shopping Cart
+
+![Shopping Cart](screenshots/cart.png)
+
+### Payment System
+
+![Payment](screenshots/payment.png)
+
+### Invoice & Billing
+
+![Invoice](screenshots/invoice.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](screenshots/admin.png)
+
+### Retail POS System
+
+![POS System](screenshots/pos.png)
+
+### Mobile Experience
+
+![Mobile View](screenshots/mobile.png)
+
+## 📁 Project Structure
+
+```text
+OFFMODE/
+├── frontend/
+├── public/
+├── screenshots/
+├── server.js
+├── setup-admin.js
+├── package.json
+├── package-lock.json
+├── vite.config.mjs
+├── .gitignore
+└── README.md
+```
+
+## ⚙️ Installation & Setup
+
+### Prerequisites
+
+- Node.js 24
+- npm
+- Git
+
+### Clone the Repository
+
+```bash
+git clone https://github.com/arjunadurkar19/OFFMODE.git
+cd OFFMODE
+```
+
+### Install Dependencies
+
+```bash
 npm install
+```
+
+### Start Development Server
+
+```bash
 npm run dev
 ```
-Open http://localhost:5173. Node API runs on port 3001, SQLite database is created automatically. No XAMPP required.
 
-Create your own admin after starting the server once:
-```sh
-node setup-admin.js admin@example.com "replace-with-your-own-long-password"
+### Create Production Build
+
+```bash
+npm run build
 ```
-Open http://localhost:5173/admin.html. POS is /pos.html.
 
-Production: `npm run build` then `npm start`, open http://localhost:3001. Host on a Node-compatible service with persistent writable disk; static hosting alone cannot run the backend.
+### Start Production Server
 
-150 seeded demo SKUs, six categories, 30 added studio variants. Images use the original remote Unsplash URLs (reused across variants; internet required). Men/women edits retain the original demo grouping logic, not verified gender metadata. Customer registration, cart, wishlist, checkout, order history, admin inventory/account/order management, CSV export and barcode POS are included. Checkout and manual UPI POS are demonstrations, not a payment gateway. Contact/newsletter are demo feedback only. No real customer data or credentials included. The original visual CSS and editorial sections are retained; the admin layout and interactive UI have been rewritten, so pixel-identical rendering is not guaranteed. Navigation uses Vite multi-page JSX entry points, not React Router. 
+```bash
+npm start
+```
 
-Verification: Node syntax and fresh product API checked (150 unique SKUs). Frontend dependencies could not be installed in the preparation environment, so build/browser and full checkout tests are still required. Do not use with real customers without a security review.
+## 🔌 API
 
-## Billing upgrade
-Use coupon OFF10 for 10% off. Checkout payment methods are simulations; no gateway or payment QR is connected. POS records manual payment method; split is a label only. Invoice shows product images and Code 39 invoice barcode; use browser Print / Save PDF. Tax is not calculated separately; not a statutory GST invoice. Existing database is migrated automatically. Browser testing required.
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | /api/products | Retrieve product catalogue |
+
+## 🚀 Deployment
+
+The application is deployed on Render using GitHub integration.
+
+- Build Command: npm ci --include=dev && npm run build
+- Start Command: npm start
+- Runtime: Node.js
+
+## 🎯 Project Objectives
+
+This project demonstrates practical full-stack development skills,
+including:
+
+- React component-based development
+- REST API integration
+- Database management
+- E-commerce business logic
+- Shopping cart management
+- Billing and invoice generation
+- Responsive web development
+- Production builds and cloud deployment
+
+## ⚠️ Demo Limitations
+
+- Payment methods are for demonstration purposes only.
+- SQLite data may reset on free cloud hosting.
+- The application is intended as a portfolio project,
+  not a production-ready commercial payment platform.
+
+## 🔮 Future Enhancements
+
+- Real payment gateway integration
+- Persistent cloud database
+- Email order confirmation
+- Advanced sales analytics
+- Enhanced authentication and security
+- Order tracking
+- GST-compliant invoicing
+
+## 👨‍💻 Developer
+
+### Arjun Adurkar
+
+Aspiring Full-Stack Developer
+
+Computer Science & Engineering
+Sanjay Ghodawat University
+
+GitHub: https://github.com/arjunadurkar19
+
+## ⭐ Support
+
+If you find this project interesting, consider giving
+the repository a star.
+
+---
+
+Designed & Developed by Arjun Adurkar © 2026
+
+OFFMODE — The Art of Being Different.
